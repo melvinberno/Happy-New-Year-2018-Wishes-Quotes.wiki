@@ -3,6 +3,7 @@ New Year is around the corner. We all want to start everything on a good note of
 Most of us welcome a very Happy New Year on a positive note with a bright smile on their face and a spring in their step. It is that time of the year when friends and family members come together to greet each other with open arms. Nowadays various avenues are found by which one can send a quick message to others which are both delivered instantly and cost-effective. Look at the various animated icons and images, Happy New Year Pictures and GIF images are available on various online platforms and you can choose the one that meets your standard and requirement the most. 
 
 **Inspire Everyone with Happy New Year 2018 Quotes**
+
 •	Regardless of what nightfall that steals our life, may dawn cast us another day to weave new hopes and dreams.I wish you Happy New Year from the bottom of my heart.
 
 •	Let this New Year be the one, where all your dreams come true, so with a joyful heart to put a start to this year anew. Wishing you a happy and prosperous New Year 2018.
